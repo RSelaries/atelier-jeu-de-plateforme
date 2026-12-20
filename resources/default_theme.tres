@@ -1,43 +1,15 @@
 [gd_resource type="Theme" format=3 uid="uid://drunvisfv5ctk"]
 
 [ext_resource type="FontFile" uid="uid://dmbqoxbmvr13w" path="res://assets/fonts/press_start.ttf" id="1_mwhd1"]
-[ext_resource type="Texture2D" uid="uid://dm8uiea0fxthf" path="res://assets/tilesets/interface_tileset.png" id="1_nva1m"]
+[ext_resource type="Texture2D" uid="uid://cux4wp1mfjia1" path="res://assets/tilesets/ui.png" id="2_2pkyf"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nva1m"]
-bg_color = Color(1, 1, 1, 0)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-border_color = Color(0.23529412, 0.6745098, 0.84313726, 1)
-expand_margin_left = 2.0
-expand_margin_top = 2.0
-expand_margin_right = 2.0
-expand_margin_bottom = 2.0
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_2pkyf"]
-atlas = ExtResource("1_nva1m")
-region = Rect2(16, 96, 16, 16)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_og51b"]
-content_margin_left = 5.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-texture = SubResource("AtlasTexture_2pkyf")
-texture_margin_left = 3.0
-texture_margin_top = 3.0
-texture_margin_right = 3.0
-texture_margin_bottom = 3.0
-expand_margin_top = 1.0
-axis_stretch_horizontal = 1
-axis_stretch_vertical = 1
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l3nas"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nva1m"]
-atlas = ExtResource("1_nva1m")
-region = Rect2(0, 96, 16, 16)
+atlas = ExtResource("2_2pkyf")
+region = Rect2(0, 16, 16, 16)
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mwhd1"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_og51b"]
 content_margin_left = 5.0
 content_margin_top = 4.0
 content_margin_right = 4.0
@@ -51,17 +23,212 @@ expand_margin_top = 1.0
 axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_71x3p"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mwhd1"]
+content_margin_left = 5.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+texture = SubResource("AtlasTexture_71x3p")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+expand_margin_top = 1.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nva1m"]
 content_margin_left = 5.0
 content_margin_top = 6.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
-texture = SubResource("AtlasTexture_2pkyf")
+texture = SubResource("AtlasTexture_nva1m")
 texture_margin_left = 3.0
 texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 expand_margin_bottom = 1.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uwk1s"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(16, 8, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_og51b"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(16, 0, 16, 8)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2pkyf"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_2pkyf"]
+content_margin_left = 4.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+grow_begin = 16.0
+grow_end = 16.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4s7ec"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(32, 16, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rivam"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(40, 24, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uadh8"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(0, 40, 16, 8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w72j2"]
+texture = SubResource("AtlasTexture_uadh8")
+texture_margin_left = 2.0
+texture_margin_top = 3.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0konk"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(0, 32, 16, 8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4s7ec"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+texture = SubResource("AtlasTexture_0konk")
+texture_margin_left = 2.0
+texture_margin_top = 3.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l3nas"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(24, 32, 8, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qd56w"]
+content_margin_left = 2.0
+content_margin_top = 1.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.2784314, 0.1764706, 0.23529412, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_og51b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w7mbl"]
+content_margin_left = 7.0
+content_margin_top = 3.0
+content_margin_right = 7.0
+content_margin_bottom = 3.0
+bg_color = Color(0.2784314, 0.1764706, 0.23529412, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w72j2"]
+content_margin_left = 7.0
+content_margin_top = 3.0
+content_margin_right = 7.0
+content_margin_bottom = 3.0
+bg_color = Color(0.2784314, 0.1764706, 0.23529412, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+expand_margin_left = 1.0
+expand_margin_top = 3.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uwk1s"]
+content_margin_left = 7.0
+content_margin_top = 3.0
+content_margin_right = 7.0
+content_margin_bottom = 3.0
+bg_color = Color(0.2784314, 0.1764706, 0.23529412, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2pkyf"]
+content_margin_bottom = 0.0
+bg_color = Color(0, 0, 0, 0)
+border_width_bottom = 1
+border_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qd56w"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(16, 16, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7mbl"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(16, 24, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w72j2"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(24, 16, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wdiyg"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(24, 24, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kk425"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(40, 0, 8, 8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qd56w"]
+texture = SubResource("AtlasTexture_kk425")
+texture_margin_left = 2.0
+texture_margin_top = 3.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsk3a"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(40, 8, 8, 8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uwk1s"]
+texture = SubResource("AtlasTexture_bsk3a")
+texture_margin_left = 2.0
+texture_margin_top = 3.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76tm7"]
+atlas = ExtResource("2_2pkyf")
+region = Rect2(32, 0, 8, 16)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2pkyf"]
+content_margin_top = 0.0
+content_margin_bottom = 0.0
+texture = SubResource("AtlasTexture_76tm7")
+texture_margin_left = 2.0
+texture_margin_top = 3.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
 axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 
@@ -71,8 +238,40 @@ default_font_size = 8
 Button/colors/font_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
 Button/colors/font_hover_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
 Button/colors/font_pressed_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
-Button/styles/focus = SubResource("StyleBoxFlat_nva1m")
+Button/styles/focus = SubResource("StyleBoxEmpty_l3nas")
 Button/styles/hover = SubResource("StyleBoxTexture_og51b")
 Button/styles/normal = SubResource("StyleBoxTexture_mwhd1")
 Button/styles/pressed = SubResource("StyleBoxTexture_nva1m")
+CheckButton/icons/checked = SubResource("AtlasTexture_uwk1s")
+CheckButton/icons/unchecked = SubResource("AtlasTexture_og51b")
+CheckButton/styles/focus = SubResource("StyleBoxEmpty_2pkyf")
+CheckButton/styles/hover = SubResource("StyleBoxEmpty_2pkyf")
+CheckButton/styles/normal = SubResource("StyleBoxEmpty_2pkyf")
+CheckButton/styles/pressed = SubResource("StyleBoxEmpty_2pkyf")
+HSeparator/styles/separator = SubResource("StyleBoxLine_2pkyf")
+HSlider/icons/grabber = SubResource("AtlasTexture_4s7ec")
+HSlider/icons/grabber_highlight = SubResource("AtlasTexture_rivam")
+HSlider/styles/grabber_area = SubResource("StyleBoxTexture_w72j2")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxTexture_w72j2")
+HSlider/styles/slider = SubResource("StyleBoxTexture_4s7ec")
 Label/colors/font_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+OptionButton/icons/arrow = SubResource("AtlasTexture_l3nas")
+TabContainer/colors/font_hovered_color = Color(0.23529412, 0.6745098, 0.84313726, 1)
+TabContainer/colors/font_selected_color = Color(0.23529412, 0.6745098, 0.84313726, 1)
+TabContainer/colors/font_unselected_color = Color(0.80784315, 0.77254903, 0.7176471, 1)
+TabContainer/styles/panel = SubResource("StyleBoxFlat_qd56w")
+TabContainer/styles/tab_focus = SubResource("StyleBoxEmpty_og51b")
+TabContainer/styles/tab_hovered = SubResource("StyleBoxFlat_w7mbl")
+TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_w72j2")
+TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_uwk1s")
+TabContainer/styles/tabbar_background = SubResource("StyleBoxFlat_2pkyf")
+VScrollBar/icons/decrement = SubResource("AtlasTexture_qd56w")
+VScrollBar/icons/decrement_highlight = SubResource("AtlasTexture_w7mbl")
+VScrollBar/icons/decrement_pressed = SubResource("AtlasTexture_w7mbl")
+VScrollBar/icons/increment = SubResource("AtlasTexture_w72j2")
+VScrollBar/icons/increment_highlight = SubResource("AtlasTexture_wdiyg")
+VScrollBar/icons/increment_pressed = SubResource("AtlasTexture_wdiyg")
+VScrollBar/styles/grabber = SubResource("StyleBoxTexture_qd56w")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxTexture_uwk1s")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_uwk1s")
+VScrollBar/styles/scroll = SubResource("StyleBoxTexture_2pkyf")

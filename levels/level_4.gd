@@ -9,5 +9,5 @@ func _ready() -> void:
 func _on_button_pressed() -> void:
 	Player.coin_amount = 0
 	Player.key_amount = 0
-	PersistanceManager.collectibles = {}
+	PersistanceKey.persistance_keys = {}
 	SceneManager.change_scene_to_file("res://levels/level_0.tscn")

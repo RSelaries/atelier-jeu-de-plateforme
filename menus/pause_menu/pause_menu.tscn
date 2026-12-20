@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://bgnru2ugsrx56" path="res://assets/textures/dither_gradient.png" id="1_5hbt6"]
 [ext_resource type="Script" uid="uid://cgfwu3vhhb8jx" path="res://menus/pause_menu/pause_menu.gd" id="1_rd7dy"]
 [ext_resource type="Texture2D" uid="uid://dm8uiea0fxthf" path="res://assets/tilesets/interface_tileset.png" id="3_qd56w"]
+[ext_resource type="Texture2D" uid="uid://cux4wp1mfjia1" path="res://assets/tilesets/ui.png" id="4_4s7ec"]
+[ext_resource type="Texture2D" uid="uid://dn5ehvpg5n2py" path="res://assets/tilesets/inputs_tileset.png" id="5_l3nas"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4q5nv"]
 atlas = ExtResource("1_5hbt6")
@@ -27,6 +29,46 @@ region = Rect2(80, 48, 16, 16)
 [sub_resource type="AtlasTexture" id="AtlasTexture_qd56w"]
 atlas = ExtResource("3_qd56w")
 region = Rect2(64, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bt0gd"]
+atlas = ExtResource("4_4s7ec")
+region = Rect2(16, 32, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qd8cd"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(305, 65, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orpgp"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(481, 65, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjmkn"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(305, 49, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_racry"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(513, 65, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hc5v2"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(273, 33, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3oo7h"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(529, 65, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjpdg"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(321, 49, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2g2at"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(497, 65, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l4eqo"]
+atlas = ExtResource("5_l3nas")
+region = Rect2(497, 97, 46, 14)
 
 [node name="PauseMenu" type="Node" unique_id=1042132819]
 process_mode = 3
@@ -93,8 +135,703 @@ layout_mode = 2
 text = "SAUVEGARDER"
 
 [node name="OptionsBtn" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=1629039934]
+unique_name_in_owner = true
 layout_mode = 2
 text = "OPTIONS"
+
+[node name="OptionsMenu" type="TabContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn" unique_id=1652285923]
+unique_name_in_owner = true
+top_level = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = -118.0
+offset_right = 227.0
+offset_bottom = 118.0
+grow_horizontal = 2
+grow_vertical = 2
+tab_alignment = 1
+current_tab = 1
+clip_tabs = false
+tab_0/icon = SubResource("AtlasTexture_bt0gd")
+tab_2/title = "Sons"
+tab_3/title = "Contrôles"
+
+[node name="Back" type="Control" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu" unique_id=342969076]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 0
+metadata/_tab_name = ""
+
+[node name="General" type="ScrollContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu" unique_id=616980422]
+layout_mode = 2
+scroll_horizontal_custom_step = 15.0
+scroll_vertical_custom_step = 15.0
+metadata/_tab_index = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General" unique_id=227215906]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer" unique_id=1794407456]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=250380816]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1411157356]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer" unique_id=140789467]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=859719406]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=372904625]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1160863951]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=491281484]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1586676517]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="OptionButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=897208958]
+layout_mode = 2
+size_flags_horizontal = 10
+selected = 0
+item_count = 2
+popup/item_0/text = "Caca"
+popup/item_0/id = 0
+popup/item_1/text = "Pipi"
+popup/item_1/id = 1
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1492550360]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=669022849]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=2031236045]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=315720735]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1202101431]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1278055478]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1169915293]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=16514730]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=316300795]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=8769304]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=965800180]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=1965544824]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer8" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=518535505]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer8" unique_id=434682311]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer8" unique_id=2123973835]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer9" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1367810445]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer9" unique_id=1378443987]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer9" unique_id=1616824997]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer10" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=170536324]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer10" unique_id=443559948]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer10" unique_id=1894176445]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer11" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=310014678]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer11" unique_id=1359163996]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer11" unique_id=2041113625]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer12" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1295341267]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer12" unique_id=344211822]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer12" unique_id=1136537430]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer13" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1998799118]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer13" unique_id=82300067]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer13" unique_id=1104283903]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer14" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1842467747]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer14" unique_id=705519696]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer14" unique_id=401366428]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer15" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=460394924]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer15" unique_id=793536073]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer15" unique_id=1279916305]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer16" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1446882733]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer16" unique_id=68241737]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer16" unique_id=192370056]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer17" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=58630801]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer17" unique_id=776517216]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer17" unique_id=323493144]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer18" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=44494833]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer18" unique_id=1427436455]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer18" unique_id=603796177]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer19" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=518206882]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer19" unique_id=166619760]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer19" unique_id=1743781586]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer20" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1786930598]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer20" unique_id=431924868]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer20" unique_id=1610957466]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer21" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1920399693]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer21" unique_id=1086545009]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer21" unique_id=762964152]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer22" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1468508384]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer22" unique_id=1278918215]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer22" unique_id=467616137]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer23" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1198853976]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer23" unique_id=619616278]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer23" unique_id=352961912]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer24" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=220736447]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer24" unique_id=227840853]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer24" unique_id=2098422205]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer25" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=498970538]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer25" unique_id=952127435]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer25" unique_id=1670510621]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer26" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1150967203]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer26" unique_id=1315339530]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer26" unique_id=1330784477]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer27" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=2028173159]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer27" unique_id=621468505]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer27" unique_id=911248044]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer28" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=1043525002]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer28" unique_id=339178060]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer28" unique_id=2103341720]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer29" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=487964851]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer29" unique_id=1244950501]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer29" unique_id=1753564142]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer30" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=107371321]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer30" unique_id=1816734718]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer30" unique_id=63190798]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer31" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=2014041624]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer31" unique_id=2128589480]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer31" unique_id=153305291]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer32" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=341772119]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer32" unique_id=1771436983]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer32" unique_id=184250075]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer33" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=2027100579]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer33" unique_id=492168945]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer33" unique_id=549241647]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer34" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer" unique_id=86123249]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer34" unique_id=916374312]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caca ?"
+
+[node name="CheckButton" type="CheckButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/General/MarginContainer/VBoxContainer/HBoxContainer34" unique_id=2121788984]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="Sounds" type="ScrollContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu" unique_id=231618783]
+visible = false
+layout_mode = 2
+scroll_horizontal_custom_step = 15.0
+scroll_vertical_custom_step = 15.0
+metadata/_tab_index = 2
+metadata/_tab_name = "Sons"
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds" unique_id=972413308]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer" unique_id=2019039533]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer" unique_id=1347639879]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer/VBoxContainer" unique_id=2000625430]
+layout_mode = 2
+text = "Général"
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1707829669]
+layout_mode = 2
+value = 95.0
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer" unique_id=1842124079]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer/VBoxContainer2" unique_id=191587294]
+layout_mode = 2
+text = "SFX"
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer/VBoxContainer2" unique_id=267714396]
+layout_mode = 2
+value = 65.0
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer" unique_id=2100451468]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer/VBoxContainer3" unique_id=1327971259]
+layout_mode = 2
+text = "Musique"
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Sounds/MarginContainer/VBoxContainer/VBoxContainer3" unique_id=1008432230]
+layout_mode = 2
+value = 75.0
+
+[node name="Controls" type="ScrollContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu" unique_id=515949926]
+visible = false
+layout_mode = 2
+scroll_horizontal_custom_step = 15.0
+scroll_vertical_custom_step = 15.0
+metadata/_tab_index = 3
+metadata/_tab_name = "Contrôles"
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls" unique_id=791707577]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer" unique_id=1050658443]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=760522121]
+layout_mode = 2
+text = "Déplacements"
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=2096882896]
+layout_mode = 2
+
+[node name="Separator" type="Control" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=24018486]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=356297245]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1514021378]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Haut"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1187778349]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="TextureButton" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer2/HBoxContainer" unique_id=381720100]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_qd8cd")
+
+[node name="TextureButton2" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer2/HBoxContainer" unique_id=447686908]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_orpgp")
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=1875491560]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=718097773]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Bas"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=1345285887]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="TextureButton2" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer4/HBoxContainer" unique_id=238802801]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_gjmkn")
+
+[node name="TextureButton3" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer4/HBoxContainer" unique_id=120543347]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_racry")
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=1221772819]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1652438030]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Gauche"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1501143871]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="TextureButton" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer5/HBoxContainer" unique_id=1542951501]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_hc5v2")
+
+[node name="TextureButton2" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer5/HBoxContainer" unique_id=1960492506]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_3oo7h")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=1229765029]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1713713317]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Droite"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=635123560]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="TextureButton" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer3/HBoxContainer" unique_id=1146068014]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_hjpdg")
+
+[node name="TextureButton2" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer3/HBoxContainer" unique_id=1505867748]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_2g2at")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=1950654627]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer" unique_id=713628471]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Sauter"
+
+[node name="TextureButton" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer" unique_id=515058404]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+size_flags_horizontal = 10
+texture_normal = SubResource("AtlasTexture_l4eqo")
+
+[node name="Separator3" type="Control" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=262916068]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=1203082941]
+layout_mode = 2
+text = "Actions"
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=2044571485]
+layout_mode = 2
+
+[node name="Separator2" type="Control" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=605841560]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer" unique_id=698071606]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=371406468]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Intéragir"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=1259338060]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="TextureButton2" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer6/HBoxContainer" unique_id=741876587]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_qd8cd")
+
+[node name="TextureButton3" type="TextureButton" parent="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu/Controls/MarginContainer/VBoxContainer/HBoxContainer6/HBoxContainer" unique_id=1393571539]
+modulate = Color(0.80784315, 0.77254903, 0.7176471, 1)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_orpgp")
 
 [node name="QuitBtn" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=723353152]
 visible = false
@@ -103,4 +840,5 @@ text = "QUITTER"
 
 [connection signal="pressed" from="CanvasLayer/CenterContainer/VBoxContainer/ResumeBtn" to="." method="_on_resume_btn_pressed"]
 [connection signal="pressed" from="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn" to="." method="_on_options_btn_pressed"]
+[connection signal="tab_clicked" from="CanvasLayer/CenterContainer/VBoxContainer/OptionsBtn/OptionsMenu" to="." method="_on_options_menu_tab_clicked"]
 [connection signal="pressed" from="CanvasLayer/CenterContainer/VBoxContainer/QuitBtn" to="." method="_on_quit_btn_pressed"]
