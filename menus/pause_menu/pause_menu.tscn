@@ -35,7 +35,6 @@ script = ExtResource("1_rd7dy")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1163183221]
 process_mode = 2
 layer = 110
-visible = false
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1053278131]
 modulate = Color(0.2784314, 0.1764706, 0.23529412, 1)
@@ -61,7 +60,7 @@ theme_override_constants/separation = 5
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=894079155]
 layout_mode = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = -6
 alignment = 1
 
 [node name="P" type="TextureRect" parent="CanvasLayer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=968129947]
@@ -88,8 +87,12 @@ texture = SubResource("AtlasTexture_qd56w")
 layout_mode = 2
 text = "REPRENDRE"
 
-[node name="OptionsBtn" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=1629039934]
+[node name="SaveBtn" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=885384983]
 visible = false
+layout_mode = 2
+text = "SAUVEGARDER"
+
+[node name="OptionsBtn" type="Button" parent="CanvasLayer/CenterContainer/VBoxContainer" unique_id=1629039934]
 layout_mode = 2
 text = "OPTIONS"
 

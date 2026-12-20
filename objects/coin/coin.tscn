@@ -12,7 +12,7 @@ script = ExtResource("1_gp412")
 
 [node name="PersistanceKey" type="Node" parent="." unique_id=1738018277]
 script = ExtResource("2_2clvd")
-persistant_var_name = &"picked_up"
+persistant_properties = Array[StringName]([&"picked_up"])
 metadata/_custom_type_script = "uid://ds64dw34sry7o"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=559363067]

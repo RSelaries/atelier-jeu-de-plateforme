@@ -64,4 +64,4 @@ vertical_alignment = 1
 
 [node name="PersistanceKey" type="Node" parent="." unique_id=1493201929]
 script = ExtResource("3_08cju")
-persistant_var_name = &"opened"
+persistant_properties = Array[StringName]([&"opened"])

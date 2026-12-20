@@ -74,7 +74,7 @@ shape = SubResource("RectangleShape2D_qd8cd")
 
 [node name="PersistanceKey" type="Node" parent="." unique_id=2127782282]
 script = ExtResource("3_y765d")
-persistant_var_name = &"locked"
+persistant_properties = Array[StringName]([&"locked"])
 metadata/_custom_type_script = "uid://ds64dw34sry7o"
 
 [node name="HintLabel" type="Label" parent="." unique_id=1753013445]
